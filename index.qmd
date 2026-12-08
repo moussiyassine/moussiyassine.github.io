@@ -12,7 +12,7 @@ about:
       href: https://www.linkedin.com/in/moussiyassine/
     - icon: envelope
       text: Email
-      href: mailto:yassinemoussiytb@gmail.com
+      href: mailto:yassine.moussi@uir.ac.ma
     - icon: file-earmark-text
       text: CV
       href: cv.qmd

@@ -18,28 +18,28 @@
     "href": "research.html#earlier-work",
     "title": "Research",
     "section": "Earlier work",
-    "text": "Earlier work\n\nSpeculative Bubbles and Irrational Exuberance in MASI-listed Real Estate Securities\nBachelor’s final project · Mohammed V University in Rabat · 2024\nFinal project of my Bachelor’s degree in Money, Banking and Finance, studying speculative bubbles and irrational exuberance in real estate securities listed on the Casablanca Stock Exchange (MASI).\nFinancial markets Behavioral finance Real estate"
+    "text": "Earlier work\n\nSpeculative Bubbles and Irrational Exuberance in MASI-listed Real Estate Securities\nBachelor’s final project · Mohammed V University in Rabat · 2024\nFinal project of my Bachelor’s degree in Money, Banking and Finance, studying speculative bubbles and irrational exuberance in real estate development securities listed on the Casablanca Stock Exchange (MASI), using the SADF bubble-detection test, Granger causality and impulse response functions.\nFinancial markets Behavioral finance Real estate"
   },
   {
     "objectID": "cv.html",
     "href": "cv.html",
     "title": "Curriculum Vitae",
     "section": "",
-    "text": "2026 – present\n\nPhD in Economics — Université Internationale de Rabat\nDoctoral research on informality and social protection.\n\n\n\n2024 – 2026\n\nMaster’s Degree, Economics and Public Policy Evaluation — Mohammed V University in Rabat\nCoursework in microeconomics, macroeconomics, public and development economics, econometrics and cost-benefit analysis. Focus on causal inference (RCTs, DiD, RDD, IV, matching, synthetic control) and microsimulation.\n\n\n\n2021 – 2024\n\nBachelor’s Degree, Money, Banking and Finance — Mohammed V University in Rabat\nFinal project on speculative bubbles in MASI-listed real estate securities."
+    "text": "2026 – present\n\nPhD in Economics — Université Internationale de Rabat (UIR)\nResearch on informality, social protection and formalization decisions. Funded by a UIR doctoral scholarship.\n\n\n\n2024 – 2026\n\nMaster’s in Economics and Public Policy Evaluation — Mohammed V University in Rabat, Faculty of Legal, Economic and Social Sciences (Agdal)\nCoursework: Impact Evaluation, Econometrics, Microeconomics, Macroeconomics, Development Economics.\nMethods: RCTs, DiD, RDD, IV, matching, synthetic control, cost-benefit analysis, microsimulation.\n\n\n\n2021 – 2024\n\nBachelor’s in Economics — Money, Banking and Finance — Mohammed V University in Rabat, Faculty of Legal, Economic and Social Sciences (Agdal)\nFinal year project: speculative bubbles in MASI-listed real estate securities (SADF test, Granger causality, impulse response functions)."
   },
   {
     "objectID": "cv.html#education",
     "href": "cv.html#education",
     "title": "Curriculum Vitae",
     "section": "",
-    "text": "2026 – present\n\nPhD in Economics — Université Internationale de Rabat\nDoctoral research on informality and social protection.\n\n\n\n2024 – 2026\n\nMaster’s Degree, Economics and Public Policy Evaluation — Mohammed V University in Rabat\nCoursework in microeconomics, macroeconomics, public and development economics, econometrics and cost-benefit analysis. Focus on causal inference (RCTs, DiD, RDD, IV, matching, synthetic control) and microsimulation.\n\n\n\n2021 – 2024\n\nBachelor’s Degree, Money, Banking and Finance — Mohammed V University in Rabat\nFinal project on speculative bubbles in MASI-listed real estate securities."
+    "text": "2026 – present\n\nPhD in Economics — Université Internationale de Rabat (UIR)\nResearch on informality, social protection and formalization decisions. Funded by a UIR doctoral scholarship.\n\n\n\n2024 – 2026\n\nMaster’s in Economics and Public Policy Evaluation — Mohammed V University in Rabat, Faculty of Legal, Economic and Social Sciences (Agdal)\nCoursework: Impact Evaluation, Econometrics, Microeconomics, Macroeconomics, Development Economics.\nMethods: RCTs, DiD, RDD, IV, matching, synthetic control, cost-benefit analysis, microsimulation.\n\n\n\n2021 – 2024\n\nBachelor’s in Economics — Money, Banking and Finance — Mohammed V University in Rabat, Faculty of Legal, Economic and Social Sciences (Agdal)\nFinal year project: speculative bubbles in MASI-listed real estate securities (SADF test, Granger causality, impulse response functions)."
   },
   {
     "objectID": "cv.html#research-experience",
     "href": "cv.html#research-experience",
     "title": "Curriculum Vitae",
     "section": "Research experience",
-    "text": "Research experience\n\nMay – Jul 2026\n\nResearch Intern — Ministry of Economy and Finance, Rabat\nEvaluation of Morocco’s Daylight Saving Time policies (2008 seasonal and 2018 permanent) on energy consumption, stroke mortality and road safety.\n\nEnd-to-end research: literature review, descriptive analysis and causal identification.\nDifference-in-Discontinuities design (Grembi et al., 2016) on high-frequency electricity data, separating transition effects from regime effects.\nSynthetic Control Method (annual, cross-country) to estimate regime-level effects on all outcomes."
+    "text": "Research experience\n\nApr – Jul 2026\n\nResearch Intern — Master’s Thesis — Ministry of Economy and Finance, Directorate of Studies and Financial Forecasts (DEPF), Rabat\n\nEvaluated the impact of Daylight Saving Time in Morocco (2008 seasonal and 2018 permanent regimes) on energy consumption, stroke mortality and fatal road accidents, exploiting regulatory changes as natural experiments.\nBuilt the dataset from multiple sources (Global Burden of Disease 2023 from IHME, World Bank): cleaning, harmonization, merging and variable construction.\nEstimated short- and long-run effects with Difference-in-Discontinuities and the Synthetic Control Method in Stata; descriptive statistics in Python.\nLed the full research process, from literature review to policy-relevant conclusions and recommendations."
   },
   {
     "objectID": "cv.html#honors-awards",
@@ -49,18 +49,32 @@
     "text": "Honors & awards\n\n2026\n\nDoctoral Scholarship — Université Internationale de Rabat"
   },
   {
+    "objectID": "cv.html#academic-projects",
+    "href": "cv.html#academic-projects",
+    "title": "Curriculum Vitae",
+    "section": "Academic projects",
+    "text": "Academic projects\nCausal inference, impact evaluation and econometrics\n\nReconstructed the RCT evaluation of Morocco’s TAYSSIR education program: Theory of Change, evaluation design, identification strategy, replication and recommendations.\nPresented nonparametric instrumental variable methods, replicating Card (1995) on returns to education (college proximity instrument).\nReviewed Angrist and Lavy’s Maimonides’ Rule regression discontinuity design; presented matching methods (PSM, IPTW) on health data.\nApplied panel data methods: fixed, random and correlated random effects models.\n\nEducational mobility & equal opportunities in France\n\nAnalyzed educational mobility and school segregation in France with PISA microdata in R, accounting for survey weights and benchmarking against OECD averages.\n\nSurvey design, structural modeling and microsimulation\n\nPresented data collection for evaluations: survey design, mixed methods, fieldwork planning and quality assurance.\nRebuilt microsimulation model components (GAMS) and replicated a DSGE model for fiscal policy analysis (MATLAB/Dynare)."
+  },
+  {
     "objectID": "cv.html#skills",
     "href": "cv.html#skills",
     "title": "Curriculum Vitae",
     "section": "Skills",
-    "text": "Skills\nEconometrics & causal inference: Difference-in-Differences, Regression Discontinuity, Difference-in-Discontinuities, Synthetic Control, IV, panel data, impact evaluation, cost-benefit analysis, microsimulation\nSoftware: Stata, R, Python (pandas), LaTeX\nCertifications: Data Cleaning with pandas (Anaconda, 2026)"
+    "text": "Skills\nMethods: RCT, Difference-in-Differences, Regression Discontinuity, Difference-in-Discontinuities, Instrumental Variables, Synthetic Control, Matching, Panel data, Cost-Benefit Analysis, Microsimulation\nTechnical tools: Stata, R, Python, SPSS, KoboToolbox, EViews, MATLAB (Dynare), GAMS, n8n\nDocument tools: LaTeX, Excel, Word, PowerPoint\nCertifications: Data Cleaning with pandas (Anaconda, 2026)"
   },
   {
     "objectID": "cv.html#languages",
     "href": "cv.html#languages",
     "title": "Curriculum Vitae",
     "section": "Languages",
-    "text": "Languages\nArabic (native) · French (native) · English (full professional proficiency)"
+    "text": "Languages\nArabic (native) · French (fluent) · English (fluent)"
+  },
+  {
+    "objectID": "cv.html#extracurricular-activities",
+    "href": "cv.html#extracurricular-activities",
+    "title": "Curriculum Vitae",
+    "section": "Extracurricular activities",
+    "text": "Extracurricular activities\nECOPOLIS Club, FSJES Agdal (since 2024) — discussions and training sessions on public policy.\nConferences and seminars in economics, e.g. presentation of the OECD report Africa’s Development Dynamics 2025."
   },
   {
     "objectID": "index.html",

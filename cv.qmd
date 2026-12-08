@@ -8,8 +8,8 @@ title: "Curriculum Vitae"
 [2026 – present]{.cv-date}
 
 ::: {.cv-body}
-**PhD in Economics** — Université Internationale de Rabat\
-Doctoral research on informality and social protection.
+**PhD in Economics** — Université Internationale de Rabat (UIR)\
+Research on informality, social protection and formalization decisions. Funded by a UIR doctoral scholarship.
 :::
 :::
 
@@ -17,8 +17,9 @@ Doctoral research on informality and social protection.
 [2024 – 2026]{.cv-date}
 
 ::: {.cv-body}
-**Master's Degree, Economics and Public Policy Evaluation** — Mohammed V University in Rabat\
-Coursework in microeconomics, macroeconomics, public and development economics, econometrics and cost-benefit analysis. Focus on causal inference (RCTs, DiD, RDD, IV, matching, synthetic control) and microsimulation.
+**Master's in Economics and Public Policy Evaluation** — Mohammed V University in Rabat, Faculty of Legal, Economic and Social Sciences (Agdal)\
+Coursework: Impact Evaluation, Econometrics, Microeconomics, Macroeconomics, Development Economics.\
+Methods: RCTs, DiD, RDD, IV, matching, synthetic control, cost-benefit analysis, microsimulation.
 :::
 :::
 
@@ -26,23 +27,23 @@ Coursework in microeconomics, macroeconomics, public and development economics, 
 [2021 – 2024]{.cv-date}
 
 ::: {.cv-body}
-**Bachelor's Degree, Money, Banking and Finance** — Mohammed V University in Rabat\
-Final project on speculative bubbles in MASI-listed real estate securities.
+**Bachelor's in Economics — Money, Banking and Finance** — Mohammed V University in Rabat, Faculty of Legal, Economic and Social Sciences (Agdal)\
+Final year project: speculative bubbles in MASI-listed real estate securities (SADF test, Granger causality, impulse response functions).
 :::
 :::
 
 ## Research experience
 
 ::: {.cv-row}
-[May – Jul 2026]{.cv-date}
+[Apr – Jul 2026]{.cv-date}
 
 ::: {.cv-body}
-**Research Intern** — Ministry of Economy and Finance, Rabat\
-Evaluation of Morocco's Daylight Saving Time policies (2008 seasonal and 2018 permanent) on energy consumption, stroke mortality and road safety.
+**Research Intern — Master's Thesis** — Ministry of Economy and Finance, Directorate of Studies and Financial Forecasts (DEPF), Rabat
 
-- End-to-end research: literature review, descriptive analysis and causal identification.
-- Difference-in-Discontinuities design (Grembi et al., 2016) on high-frequency electricity data, separating transition effects from regime effects.
-- Synthetic Control Method (annual, cross-country) to estimate regime-level effects on all outcomes.
+- Evaluated the impact of Daylight Saving Time in Morocco (2008 seasonal and 2018 permanent regimes) on energy consumption, stroke mortality and fatal road accidents, exploiting regulatory changes as natural experiments.
+- Built the dataset from multiple sources (Global Burden of Disease 2023 from IHME, World Bank): cleaning, harmonization, merging and variable construction.
+- Estimated short- and long-run effects with Difference-in-Discontinuities and the Synthetic Control Method in Stata; descriptive statistics in Python.
+- Led the full research process, from literature review to policy-relevant conclusions and recommendations.
 :::
 :::
 
@@ -56,14 +57,39 @@ Evaluation of Morocco's Daylight Saving Time policies (2008 seasonal and 2018 pe
 :::
 :::
 
+## Academic projects
+
+**Causal inference, impact evaluation and econometrics**
+
+- Reconstructed the RCT evaluation of Morocco's TAYSSIR education program: Theory of Change, evaluation design, identification strategy, replication and recommendations.
+- Presented nonparametric instrumental variable methods, replicating Card (1995) on returns to education (college proximity instrument).
+- Reviewed Angrist and Lavy's Maimonides' Rule regression discontinuity design; presented matching methods (PSM, IPTW) on health data.
+- Applied panel data methods: fixed, random and correlated random effects models.
+
+**Educational mobility & equal opportunities in France**
+
+- Analyzed educational mobility and school segregation in France with PISA microdata in R, accounting for survey weights and benchmarking against OECD averages.
+
+**Survey design, structural modeling and microsimulation**
+
+- Presented data collection for evaluations: survey design, mixed methods, fieldwork planning and quality assurance.
+- Rebuilt microsimulation model components (GAMS) and replicated a DSGE model for fiscal policy analysis (MATLAB/Dynare).
+
 ## Skills
 
-**Econometrics & causal inference:** Difference-in-Differences, Regression Discontinuity, Difference-in-Discontinuities, Synthetic Control, IV, panel data, impact evaluation, cost-benefit analysis, microsimulation
+**Methods:** RCT, Difference-in-Differences, Regression Discontinuity, Difference-in-Discontinuities, Instrumental Variables, Synthetic Control, Matching, Panel data, Cost-Benefit Analysis, Microsimulation
 
-**Software:** Stata, R, Python (pandas), LaTeX
+**Technical tools:** Stata, R, Python, SPSS, KoboToolbox, EViews, MATLAB (Dynare), GAMS, n8n
+
+**Document tools:** LaTeX, Excel, Word, PowerPoint
 
 **Certifications:** Data Cleaning with pandas (Anaconda, 2026)
 
 ## Languages
 
-Arabic (native) · French (native) · English (full professional proficiency)
+Arabic (native) · French (fluent) · English (fluent)
+
+## Extracurricular activities
+
+**ECOPOLIS Club**, FSJES Agdal (since 2024) — discussions and training sessions on public policy.\
+**Conferences and seminars in economics**, e.g. presentation of the OECD report *Africa's Development Dynamics 2025*.

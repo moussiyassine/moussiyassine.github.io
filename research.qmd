@@ -32,7 +32,7 @@ Identification relies on two complementary approaches: the **Synthetic Control M
 ### Speculative Bubbles and Irrational Exuberance in MASI-listed Real Estate Securities
 [Bachelor's final project · Mohammed V University in Rabat · 2024]{.meta}
 
-Final project of my Bachelor's degree in Money, Banking and Finance, studying speculative bubbles and irrational exuberance in real estate securities listed on the Casablanca Stock Exchange (MASI).
+Final project of my Bachelor's degree in Money, Banking and Finance, studying speculative bubbles and irrational exuberance in real estate development securities listed on the Casablanca Stock Exchange (MASI), using the SADF bubble-detection test, Granger causality and impulse response functions.
 
 [[Financial markets]{} [Behavioral finance]{} [Real estate]{}]{.tags}
 :::
