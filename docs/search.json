@@ -1,0 +1,86 @@
+[
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "PhD thesis · Université Internationale de Rabat · 2026 – present\nHow do incentives and the perceived value of social protection shape the decisions of workers and firms to formalize? My doctoral research studies these questions with applied microeconometrics and causal inference methods.\nInformal economy Social protection Labor economics Policy evaluation\n\n\n\nMaster’s thesis · Mohammed V University in Rabat · carried out at the Ministry of Economy and Finance · 2026\nThis thesis evaluates two legal time reforms in Morocco: the introduction of seasonal daylight saving time in 2008, and its replacement by permanent daylight saving time from 2018 onward. It studies their effects on electricity consumption, stroke mortality and road traffic mortality, with particular attention to pedestrians and motorcyclists, and also examines time alignment with the European Union.\nIdentification relies on two complementary approaches: the Synthetic Control Method, which estimates the average annual effect of each regime against a counterfactual built from comparable donor countries, and a Difference-in-Discontinuities design applied to intra-daily electricity consumption to isolate the immediate effects of clock changes.\nResults will be shared upon publication.\nSynthetic Control Difference-in-Discontinuities Energy Health Road safety"
+  },
+  {
+    "objectID": "research.html#work-in-progress",
+    "href": "research.html#work-in-progress",
+    "title": "Research",
+    "section": "",
+    "text": "PhD thesis · Université Internationale de Rabat · 2026 – present\nHow do incentives and the perceived value of social protection shape the decisions of workers and firms to formalize? My doctoral research studies these questions with applied microeconometrics and causal inference methods.\nInformal economy Social protection Labor economics Policy evaluation\n\n\n\nMaster’s thesis · Mohammed V University in Rabat · carried out at the Ministry of Economy and Finance · 2026\nThis thesis evaluates two legal time reforms in Morocco: the introduction of seasonal daylight saving time in 2008, and its replacement by permanent daylight saving time from 2018 onward. It studies their effects on electricity consumption, stroke mortality and road traffic mortality, with particular attention to pedestrians and motorcyclists, and also examines time alignment with the European Union.\nIdentification relies on two complementary approaches: the Synthetic Control Method, which estimates the average annual effect of each regime against a counterfactual built from comparable donor countries, and a Difference-in-Discontinuities design applied to intra-daily electricity consumption to isolate the immediate effects of clock changes.\nResults will be shared upon publication.\nSynthetic Control Difference-in-Discontinuities Energy Health Road safety"
+  },
+  {
+    "objectID": "research.html#earlier-work",
+    "href": "research.html#earlier-work",
+    "title": "Research",
+    "section": "Earlier work",
+    "text": "Earlier work\n\nSpeculative Bubbles and Irrational Exuberance in MASI-listed Real Estate Securities\nBachelor’s final project · Mohammed V University in Rabat · 2024\nFinal project of my Bachelor’s degree in Money, Banking and Finance, studying speculative bubbles and irrational exuberance in real estate securities listed on the Casablanca Stock Exchange (MASI).\nFinancial markets Behavioral finance Real estate"
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "2026 – present\n\nPhD in Economics — Université Internationale de Rabat\nDoctoral research on informality and social protection.\n\n\n\n2024 – 2026\n\nMaster’s Degree, Economics and Public Policy Evaluation — Mohammed V University in Rabat\nCoursework in microeconomics, macroeconomics, public and development economics, econometrics and cost-benefit analysis. Focus on causal inference (RCTs, DiD, RDD, IV, matching, synthetic control) and microsimulation.\n\n\n\n2021 – 2024\n\nBachelor’s Degree, Money, Banking and Finance — Mohammed V University in Rabat\nFinal project on speculative bubbles in MASI-listed real estate securities."
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "2026 – present\n\nPhD in Economics — Université Internationale de Rabat\nDoctoral research on informality and social protection.\n\n\n\n2024 – 2026\n\nMaster’s Degree, Economics and Public Policy Evaluation — Mohammed V University in Rabat\nCoursework in microeconomics, macroeconomics, public and development economics, econometrics and cost-benefit analysis. Focus on causal inference (RCTs, DiD, RDD, IV, matching, synthetic control) and microsimulation.\n\n\n\n2021 – 2024\n\nBachelor’s Degree, Money, Banking and Finance — Mohammed V University in Rabat\nFinal project on speculative bubbles in MASI-listed real estate securities."
+  },
+  {
+    "objectID": "cv.html#research-experience",
+    "href": "cv.html#research-experience",
+    "title": "Curriculum Vitae",
+    "section": "Research experience",
+    "text": "Research experience\n\nMay – Jul 2026\n\nResearch Intern — Ministry of Economy and Finance, Rabat\nEvaluation of Morocco’s Daylight Saving Time policies (2008 seasonal and 2018 permanent) on energy consumption, stroke mortality and road safety.\n\nEnd-to-end research: literature review, descriptive analysis and causal identification.\nDifference-in-Discontinuities design (Grembi et al., 2016) on high-frequency electricity data, separating transition effects from regime effects.\nSynthetic Control Method (annual, cross-country) to estimate regime-level effects on all outcomes."
+  },
+  {
+    "objectID": "cv.html#honors-awards",
+    "href": "cv.html#honors-awards",
+    "title": "Curriculum Vitae",
+    "section": "Honors & awards",
+    "text": "Honors & awards\n\n2026\n\nDoctoral Scholarship — Université Internationale de Rabat"
+  },
+  {
+    "objectID": "cv.html#skills",
+    "href": "cv.html#skills",
+    "title": "Curriculum Vitae",
+    "section": "Skills",
+    "text": "Skills\nEconometrics & causal inference: Difference-in-Differences, Regression Discontinuity, Difference-in-Discontinuities, Synthetic Control, IV, panel data, impact evaluation, cost-benefit analysis, microsimulation\nSoftware: Stata, R, Python (pandas), LaTeX\nCertifications: Data Cleaning with pandas (Anaconda, 2026)"
+  },
+  {
+    "objectID": "cv.html#languages",
+    "href": "cv.html#languages",
+    "title": "Curriculum Vitae",
+    "section": "Languages",
+    "text": "Languages\nArabic (native) · French (native) · English (full professional proficiency)"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Yassine Moussi",
+    "section": "",
+    "text": "Causal inference for public policy.\nI am a PhD candidate in Economics at Université Internationale de Rabat. My doctoral research focuses on informality and social protection: how incentives and the perceived value of social protection shape workers’ and firms’ decisions to formalize.\nBefore my PhD, I evaluated Morocco’s 2008 seasonal and 2018 permanent Daylight Saving Time reforms as part of my master’s thesis, carried out at the Ministry of Economy and Finance. I used a Difference-in-Discontinuities design on high-frequency electricity data and the Synthetic Control Method across countries."
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Yassine Moussi",
+    "section": "Research interests",
+    "text": "Research interests\nInformality · Social protection · Labor economics · Public policy evaluation · Energy · Health · Financial markets"
+  },
+  {
+    "objectID": "index.html#methods-tools",
+    "href": "index.html#methods-tools",
+    "title": "Yassine Moussi",
+    "section": "Methods & tools",
+    "text": "Methods & tools\nMethods: Difference-in-Differences, Regression Discontinuity / Difference-in-Discontinuities, Synthetic Control, Instrumental Variables, matching, RCTs, microsimulation\nTools: Stata · R · Python · LaTeX\nLanguages: Arabic, French, English"
+  }
+]

@@ -1,0 +1,39 @@
+---
+title: "Yassine Moussi"
+subtitle: "PhD Candidate in Economics · Université Internationale de Rabat"
+image: images/profile.png
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/moussiyassine/
+    - icon: envelope
+      text: Email
+      href: mailto:yassinemoussiytb@gmail.com
+    - icon: file-earmark-text
+      text: CV
+      href: cv.qmd
+---
+
+::: {.tagline}
+Causal inference for public policy.
+:::
+
+I am a PhD candidate in Economics at **Université Internationale de Rabat**. My doctoral research focuses on **informality and social protection**: how incentives and the perceived value of social protection shape workers' and firms' decisions to formalize.
+
+Before my PhD, I evaluated Morocco's 2008 seasonal and 2018 permanent Daylight Saving Time reforms as part of my master's thesis, carried out at the **Ministry of Economy and Finance**. I used a Difference-in-Discontinuities design on high-frequency electricity data and the Synthetic Control Method across countries.
+
+## Research interests
+
+Informality · Social protection · Labor economics · Public policy evaluation · Energy · Health · Financial markets
+
+## Methods & tools
+
+**Methods:** Difference-in-Differences, Regression Discontinuity / Difference-in-Discontinuities, Synthetic Control, Instrumental Variables, matching, RCTs, microsimulation
+
+**Tools:** Stata · R · Python · LaTeX
+
+**Languages:** Arabic, French, English

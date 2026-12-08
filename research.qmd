@@ -1,0 +1,38 @@
+---
+title: "Research"
+---
+
+## Work in progress
+
+::: {.project}
+### Informality and Social Protection [Doctoral research]{.badge-wip}
+[PhD thesis · Université Internationale de Rabat · 2026 – present]{.meta}
+
+How do incentives and the perceived value of social protection shape the decisions of workers and firms to formalize? My doctoral research studies these questions with applied microeconometrics and causal inference methods.
+
+[[Informal economy]{} [Social protection]{} [Labor economics]{} [Policy evaluation]{}]{.tags}
+:::
+
+::: {.project}
+### Daylight Saving Time in Morocco: Effects on Energy Savings and Mortality [Paper in preparation]{.badge-wip}
+[Master's thesis · Mohammed V University in Rabat · carried out at the Ministry of Economy and Finance · 2026]{.meta}
+
+This thesis evaluates two legal time reforms in Morocco: the introduction of seasonal daylight saving time in 2008, and its replacement by permanent daylight saving time from 2018 onward. It studies their effects on electricity consumption, stroke mortality and road traffic mortality, with particular attention to pedestrians and motorcyclists, and also examines time alignment with the European Union.
+
+Identification relies on two complementary approaches: the **Synthetic Control Method**, which estimates the average annual effect of each regime against a counterfactual built from comparable donor countries, and a **Difference-in-Discontinuities** design applied to intra-daily electricity consumption to isolate the immediate effects of clock changes.
+
+*Results will be shared upon publication.*
+
+[[Synthetic Control]{} [Difference-in-Discontinuities]{} [Energy]{} [Health]{} [Road safety]{}]{.tags}
+:::
+
+## Earlier work
+
+::: {.project}
+### Speculative Bubbles and Irrational Exuberance in MASI-listed Real Estate Securities
+[Bachelor's final project · Mohammed V University in Rabat · 2024]{.meta}
+
+Final project of my Bachelor's degree in Money, Banking and Finance, studying speculative bubbles and irrational exuberance in real estate securities listed on the Casablanca Stock Exchange (MASI).
+
+[[Financial markets]{} [Behavioral finance]{} [Real estate]{}]{.tags}
+:::

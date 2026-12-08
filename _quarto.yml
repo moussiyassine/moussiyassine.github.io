@@ -1,0 +1,38 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - "*.qmd"
+  resources:
+    - .nojekyll
+
+website:
+  title: "Yassine Moussi"
+  description: "PhD candidate in Economics — informality, social protection and public policy evaluation."
+  site-url: "https://moussiyassine.github.io"
+  favicon: images/profile.png
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: cv.qmd
+        text: CV
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/moussiyassine/
+        aria-label: LinkedIn
+      - icon: envelope
+        href: mailto:yassinemoussiytb@gmail.com
+        aria-label: Email
+  page-footer:
+    left: "© 2026 Yassine Moussi"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: false
+    smooth-scroll: true
+    lang: en

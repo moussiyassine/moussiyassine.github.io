@@ -1,0 +1,69 @@
+---
+title: "Curriculum Vitae"
+---
+
+## Education
+
+::: {.cv-row}
+[2026 – present]{.cv-date}
+
+::: {.cv-body}
+**PhD in Economics** — Université Internationale de Rabat\
+Doctoral research on informality and social protection.
+:::
+:::
+
+::: {.cv-row}
+[2024 – 2026]{.cv-date}
+
+::: {.cv-body}
+**Master's Degree, Economics and Public Policy Evaluation** — Mohammed V University in Rabat\
+Coursework in microeconomics, macroeconomics, public and development economics, econometrics and cost-benefit analysis. Focus on causal inference (RCTs, DiD, RDD, IV, matching, synthetic control) and microsimulation.
+:::
+:::
+
+::: {.cv-row}
+[2021 – 2024]{.cv-date}
+
+::: {.cv-body}
+**Bachelor's Degree, Money, Banking and Finance** — Mohammed V University in Rabat\
+Final project on speculative bubbles in MASI-listed real estate securities.
+:::
+:::
+
+## Research experience
+
+::: {.cv-row}
+[May – Jul 2026]{.cv-date}
+
+::: {.cv-body}
+**Research Intern** — Ministry of Economy and Finance, Rabat\
+Evaluation of Morocco's Daylight Saving Time policies (2008 seasonal and 2018 permanent) on energy consumption, stroke mortality and road safety.
+
+- End-to-end research: literature review, descriptive analysis and causal identification.
+- Difference-in-Discontinuities design (Grembi et al., 2016) on high-frequency electricity data, separating transition effects from regime effects.
+- Synthetic Control Method (annual, cross-country) to estimate regime-level effects on all outcomes.
+:::
+:::
+
+## Honors & awards
+
+::: {.cv-row}
+[2026]{.cv-date}
+
+::: {.cv-body}
+**Doctoral Scholarship** — Université Internationale de Rabat
+:::
+:::
+
+## Skills
+
+**Econometrics & causal inference:** Difference-in-Differences, Regression Discontinuity, Difference-in-Discontinuities, Synthetic Control, IV, panel data, impact evaluation, cost-benefit analysis, microsimulation
+
+**Software:** Stata, R, Python (pandas), LaTeX
+
+**Certifications:** Data Cleaning with pandas (Anaconda, 2026)
+
+## Languages
+
+Arabic (native) · French (native) · English (full professional proficiency)
